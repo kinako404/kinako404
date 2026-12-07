@@ -12,6 +12,6 @@
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=kinako404&hide_border=true&locale=zh_Hans" />
+<img src="https://streak-stats.demolab.com?user=kinako404&hide_border=true&locale=zh_Hans&disable_animations=true" />
 
 </div>
