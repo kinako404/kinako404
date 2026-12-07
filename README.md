@@ -9,7 +9,7 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,go,py,js,ts,bash,linux,sqlite,gradle&perline=10&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cgo%2Cpy%2Cjs%2Cts%2Cbash%2Clinux%2Csqlite%2Cgradle&perline=10&theme=dark" />
   <img src="https://skillicons.dev/icons?i=java,kotlin,go,py,js,ts,bash,linux,sqlite,gradle&perline=10&theme=light" />
 </picture>
 
