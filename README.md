@@ -8,10 +8,16 @@
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,go,py,js,ts,bash,linux,sqlite,gradle&perline=10" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,go,py,js,ts,bash,linux,sqlite,gradle&perline=10&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,go,py,js,ts,bash,linux,sqlite,gradle&perline=10&theme=light" />
+</picture>
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=kinako404&hide_border=true&locale=zh_Hans&disable_animations=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kinako404&locale=zh_Hans&hide_border=true&disable_animations=true&background=00000000&ring=F78166&fire=F78166&currStreakLabel=F78166&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=30363D" />
+  <img src="https://streak-stats.demolab.com?user=kinako404&locale=zh_Hans&hide_border=true&disable_animations=true&background=00000000&ring=F78166&fire=F78166&currStreakLabel=F78166&currStreakNum=1F2328&sideNums=1F2328&sideLabels=1F2328&dates=59636E&stroke=D0D7DE" />
+</picture>
 
 </div>
