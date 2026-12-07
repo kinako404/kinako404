@@ -6,42 +6,38 @@ username = "kinako404"
 include_private_languages = false
 
 [window]
-title = "kinako@ashtown: ~/profile — bash"
-badge = "TPS 20.0"
-command = "neofetch --kinako"
+title = "kinako@github: ~ — bash"
+badge = "ONLINE"
+command = "neofetch"
 
 [hud]
-line1 = "FOLIA 26.3 · MSPT 9.8 · REGIONS 4"
-line2 = "VANILLA_CLIENT: OK"
+line1 = "hello, world"
+line2 = "READY"
 
 [profile]
 handle = "kinako"
 host = "github"
 
-# value 里可以用 {uptime}（GitHub 账号年龄）；key 为 Languages 的一行会按 · 分段着色
-[[profile.rows]]
-key = "Role"
-value = "Minecraft 服务端 & 自托管工具"
-
+# value 里可以用 {uptime}（GitHub 账号年龄）；含 · 的值会按段着色
 [[profile.rows]]
 key = "Org"
 value = "AshTownStudio"
 
 [[profile.rows]]
-key = "Focus"
-value = "模组移植到 Folia + CraftEngine"
-
-[[profile.rows]]
 key = "Languages"
-value = "Java · Go · Python · Kotlin · JS"
+value = "Java · Python · Go · Kotlin"
 
 [[profile.rows]]
-key = "Stack"
-value = "Paper · Folia · SQLite · ComfyUI · Linux"
+key = "Web"
+value = "JavaScript · TypeScript · HTML · CSS"
 
 [[profile.rows]]
-key = "Status"
-value = "让原版客户端也能玩模组"
+key = "Scripting"
+value = "Bash · PowerShell"
+
+[[profile.rows]]
+key = "Tools"
+value = "Git · Gradle · Linux · SQLite"
 
 [[profile.rows]]
 key = "Uptime"

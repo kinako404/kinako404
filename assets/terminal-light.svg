@@ -14,10 +14,10 @@
 <circle cx="24" cy="21.5" r="6" fill="#a2483f"/>
 <circle cx="42" cy="21.5" r="6" fill="#a8772f"/>
 <circle cx="60" cy="21.5" r="6" fill="#5f8a2e"/>
-<text x="88" y="26" font-size="12.5" fill="#6b6152">kinako@ashtown: ~/profile — bash</text>
-<rect x="785.2" y="10" width="94.8" height="23" rx="11.5" fill="#ece4d4"/>
-<circle cx="800.2" cy="21.5" r="3.5" fill="#5f8a2e"/>
-<text x="810.2" y="25.5" font-size="11.5" font-weight="700" fill="#5f8a2e">TPS 20.0</text>
+<text x="88" y="26" font-size="12.5" fill="#6b6152">kinako@github: ~ — bash</text>
+<rect x="800.4" y="10" width="79.6" height="23" rx="11.5" fill="#ece4d4"/>
+<circle cx="815.4" cy="21.5" r="3.5" fill="#5f8a2e"/>
+<text x="825.4" y="25.5" font-size="11.5" font-weight="700" fill="#5f8a2e">ONLINE</text>
 <ellipse class="shadow" cx="170" cy="312" rx="78" ry="12" fill="#5a4a30"/>
 <g class="bob"><polygon points="170.00,92.00 175.50,94.75 170.00,97.50 164.50,94.75" fill="#5d9b3a" stroke="#5d9b3a" stroke-width="0.35"/>
 <polygon points="164.50,94.75 170.00,97.50 164.50,100.25 159.00,97.50" fill="#579037" stroke="#579037" stroke-width="0.35"/>
@@ -787,56 +787,53 @@
 <polygon points="252.50,220.97 258.00,218.22 258.00,224.55 252.50,227.30" fill="#442f20" stroke="#442f20" stroke-width="0.35"/>
 <polygon points="252.50,227.30 258.00,224.55 258.00,230.87 252.50,233.62" fill="#4d3625" stroke="#4d3625" stroke-width="0.35"/>
 <polygon points="252.50,233.62 258.00,230.88 258.00,237.20 252.50,239.95" fill="#583e2a" stroke="#583e2a" stroke-width="0.35"/></g>
-<text x="170" y="346" font-size="11.5" text-anchor="middle" fill="#6b6152">FOLIA 26.3 · MSPT 9.8 · REGIONS 4</text>
-<text x="170" y="366" font-size="11.5" text-anchor="middle" fill="#5f8a2e">● VANILLA_CLIENT: OK</text>
+<text x="170" y="346" font-size="11.5" text-anchor="middle" fill="#6b6152">hello, world</text>
+<text x="170" y="366" font-size="11.5" text-anchor="middle" fill="#5f8a2e">● READY</text>
 <line x1="330" y1="66" x2="330" y2="372" stroke="#d9cdb8"/>
-<text x="356" y="80" font-size="14"><tspan fill="#5f8a2e" font-weight="700">❯</tspan><tspan fill="#6b6152" dx="8">neofetch --kinako</tspan></text>
-<rect class="cursor" x="521.6" y="68" width="9" height="15" fill="#3b342b"/>
+<text x="356" y="80" font-size="14"><tspan fill="#5f8a2e" font-weight="700">❯</tspan><tspan fill="#6b6152" dx="8">neofetch</tspan></text>
+<rect class="cursor" x="445.6" y="68" width="9" height="15" fill="#3b342b"/>
 <text x="356" y="116" font-size="19" font-weight="700"><tspan fill="#a8772f">kinako</tspan><tspan fill="#6b6152">@</tspan><tspan fill="#3d7fa3">github</tspan></text>
 <line x1="356" y1="130" x2="872" y2="130" stroke="#d9cdb8" stroke-dasharray="4 4"/>
-<text x="356" y="160" font-size="13.5" font-weight="700" fill="#a8772f">Role</text>
+<text x="356" y="160" font-size="13.5" font-weight="700" fill="#a8772f">Org</text>
 <text x="452" y="160" font-size="13.5" fill="#9a8f7f">:</text>
-<text x="472" y="160" font-size="13.5" fill="#3b342b">Minecraft 服务端 &amp; 自托管工具</text>
-<text x="356" y="185" font-size="13.5" font-weight="700" fill="#5f8a2e">Org</text>
-<text x="452" y="185" font-size="13.5" fill="#9a8f7f">:</text>
-<text x="472" y="185" font-size="13.5" fill="#3b342b">AshTownStudio</text>
-<text x="356" y="210" font-size="13.5" font-weight="700" fill="#3d7fa3">Focus</text>
-<text x="452" y="210" font-size="13.5" fill="#9a8f7f">:</text>
-<text x="472" y="210" font-size="13.5" fill="#3b342b">模组移植到 Folia + CraftEngine</text>
-<text x="356" y="235" font-size="13.5" font-weight="700" fill="#7a5fb8">Languages</text>
-<text x="452" y="235" font-size="13.5" fill="#9a8f7f">:</text>
-<text x="472" y="235" font-size="13.5"><tspan fill="#a8772f">Java</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#5f8a2e">Go</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#3d7fa3">Python</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#7a5fb8">Kotlin</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#c4566f">JS</tspan></text>
-<text x="356" y="260" font-size="13.5" font-weight="700" fill="#c4566f">Stack</text>
-<text x="452" y="260" font-size="13.5" fill="#9a8f7f">:</text>
-<text x="472" y="260" font-size="13.5" fill="#3b342b">Paper · Folia · SQLite · ComfyUI · Linux</text>
-<text x="356" y="285" font-size="13.5" font-weight="700" fill="#c76a2a">Status</text>
-<text x="452" y="285" font-size="13.5" fill="#9a8f7f">:</text>
-<text x="472" y="285" font-size="13.5" fill="#3b342b">让原版客户端也能玩模组</text>
-<text x="356" y="310" font-size="13.5" font-weight="700" fill="#a8772f">Uptime</text>
+<text x="472" y="160" font-size="13.5" fill="#3b342b">AshTownStudio</text>
+<text x="356" y="190" font-size="13.5" font-weight="700" fill="#5f8a2e">Languages</text>
+<text x="452" y="190" font-size="13.5" fill="#9a8f7f">:</text>
+<text x="472" y="190" font-size="13.5"><tspan fill="#a8772f">Java</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#5f8a2e">Python</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#3d7fa3">Go</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#7a5fb8">Kotlin</tspan></text>
+<text x="356" y="220" font-size="13.5" font-weight="700" fill="#3d7fa3">Web</text>
+<text x="452" y="220" font-size="13.5" fill="#9a8f7f">:</text>
+<text x="472" y="220" font-size="13.5"><tspan fill="#a8772f">JavaScript</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#5f8a2e">TypeScript</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#3d7fa3">HTML</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#7a5fb8">CSS</tspan></text>
+<text x="356" y="250" font-size="13.5" font-weight="700" fill="#7a5fb8">Scripting</text>
+<text x="452" y="250" font-size="13.5" fill="#9a8f7f">:</text>
+<text x="472" y="250" font-size="13.5"><tspan fill="#a8772f">Bash</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#5f8a2e">PowerShell</tspan></text>
+<text x="356" y="280" font-size="13.5" font-weight="700" fill="#c4566f">Tools</text>
+<text x="452" y="280" font-size="13.5" fill="#9a8f7f">:</text>
+<text x="472" y="280" font-size="13.5"><tspan fill="#a8772f">Git</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#5f8a2e">Gradle</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#3d7fa3">Linux</tspan><tspan fill="#9a8f7f"> · </tspan><tspan fill="#7a5fb8">SQLite</tspan></text>
+<text x="356" y="310" font-size="13.5" font-weight="700" fill="#c76a2a">Uptime</text>
 <text x="452" y="310" font-size="13.5" fill="#9a8f7f">:</text>
 <text x="472" y="310" font-size="13.5" fill="#3b342b">6 年 6 个月</text>
-<rect x="356" y="339" width="24" height="12" rx="3" fill="#a2483f"/>
-<rect x="386" y="339" width="24" height="12" rx="3" fill="#c76a2a"/>
-<rect x="416" y="339" width="24" height="12" rx="3" fill="#a8772f"/>
-<rect x="446" y="339" width="24" height="12" rx="3" fill="#5f8a2e"/>
-<rect x="476" y="339" width="24" height="12" rx="3" fill="#3d7fa3"/>
-<rect x="506" y="339" width="24" height="12" rx="3" fill="#7a5fb8"/>
-<rect x="536" y="339" width="24" height="12" rx="3" fill="#c4566f"/>
-<text x="872" y="349" font-size="11" text-anchor="end" fill="#9a8f7f">kinako-light</text>
+<rect x="356" y="344" width="24" height="12" rx="3" fill="#a2483f"/>
+<rect x="386" y="344" width="24" height="12" rx="3" fill="#c76a2a"/>
+<rect x="416" y="344" width="24" height="12" rx="3" fill="#a8772f"/>
+<rect x="446" y="344" width="24" height="12" rx="3" fill="#5f8a2e"/>
+<rect x="476" y="344" width="24" height="12" rx="3" fill="#3d7fa3"/>
+<rect x="506" y="344" width="24" height="12" rx="3" fill="#7a5fb8"/>
+<rect x="536" y="344" width="24" height="12" rx="3" fill="#c4566f"/>
+<text x="872" y="354" font-size="11" text-anchor="end" fill="#9a8f7f">kinako-light</text>
 <path d="M1 392 V771 a14 14 0 0 0 14 14 H885 a14 14 0 0 0 14 -14 V392" fill="#f3ecdf" stroke="#d9cdb8"/>
 <line x1="1" y1="392" x2="899" y2="392" stroke="#d9cdb8"/>
 <text x="28" y="422" font-size="12.5"><tspan fill="#5f8a2e" font-weight="700">$</tspan><tspan fill="#6b6152" dx="6">gh stats --live</tspan></text>
-<text x="872" y="422" font-size="11" text-anchor="end" fill="#9a8f7f">synced 2026-12-07 20:51 UTC · github actions</text>
+<text x="872" y="422" font-size="11" text-anchor="end" fill="#9a8f7f">synced 2026-12-07 21:10 UTC · github actions</text>
 <rect x="28.0" y="438" width="202.0" height="66" rx="8" fill="#fbf7ef" stroke="#d9cdb8"/>
 <rect x="38.0" y="450" width="3" height="42" rx="1.5" fill="#a8772f"/>
 <text x="52.0" y="462" font-size="11" fill="#6b6152">总贡献</text>
-<text x="52.0" y="490" font-size="21" font-weight="700" fill="#3b342b">9,172</text>
+<text x="52.0" y="490" font-size="21" font-weight="700" fill="#3b342b">9,170</text>
 <text x="218.0" y="462" font-size="10.5" text-anchor="end" fill="#9a8f7f">since 2020-05-30</text>
 <rect x="242.0" y="438" width="202.0" height="66" rx="8" fill="#fbf7ef" stroke="#d9cdb8"/>
 <rect x="252.0" y="450" width="3" height="42" rx="1.5" fill="#5f8a2e"/>
 <text x="266.0" y="462" font-size="11" fill="#6b6152">近一年</text>
 <text x="266.0" y="490" font-size="21" font-weight="700" fill="#3b342b">9,157</text>
-<text x="432.0" y="462" font-size="10.5" text-anchor="end" fill="#9a8f7f">72 天有提交</text>
+<text x="432.0" y="462" font-size="10.5" text-anchor="end" fill="#9a8f7f">73 天有提交</text>
 <rect x="456.0" y="438" width="202.0" height="66" rx="8" fill="#fbf7ef" stroke="#d9cdb8"/>
 <rect x="466.0" y="450" width="3" height="42" rx="1.5" fill="#c4566f"/>
 <text x="480.0" y="462" font-size="11" fill="#6b6152">当前连续</text>
@@ -849,7 +846,7 @@
 <text x="860.0" y="462" font-size="10.5" text-anchor="end" fill="#9a8f7f">单日最多 727</text>
 <rect x="28" y="520" width="844" height="188" rx="8" fill="#fbf7ef" stroke="#d9cdb8"/>
 <text x="44" y="544" font-size="12"><tspan fill="#5f8a2e" font-weight="700">$</tspan><tspan fill="#6b6152" dx="6">git log --graph --since=1.year</tspan></text>
-<text x="856" y="544" font-size="11" text-anchor="end" fill="#5f8a2e">9,157 次贡献 · 72 个活跃日 · 单日最多 727</text>
+<text x="856" y="544" font-size="11" text-anchor="end" fill="#5f8a2e">9,157 次贡献 · 73 个活跃日 · 单日最多 727</text>
 <text x="72" y="564" font-size="10" fill="#9a8f7f">12月</text>
 <rect x="72" y="572" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="72" y="587" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
@@ -1054,7 +1051,7 @@
 <rect x="477" y="647" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="477" y="662" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="492" y="572" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
-<rect x="492" y="587" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
+<rect x="492" y="587" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="492" y="602" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
 <rect x="492" y="617" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="492" y="632" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
@@ -1152,7 +1149,7 @@
 <rect x="687" y="602" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="687" y="617" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="687" y="632" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
-<rect x="687" y="647" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
+<rect x="687" y="647" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
 <rect x="687" y="662" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="702" y="572" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <rect x="702" y="587" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
@@ -1228,6 +1225,7 @@
 <rect x="837" y="662" width="12" height="12" rx="2.5" fill="#a9c97a"/>
 <rect x="852" y="572" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
 <rect x="852" y="587" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
+<rect x="852" y="602" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
 <text x="48" y="597" font-size="10" fill="#9a8f7f">一</text>
 <text x="48" y="627" font-size="10" fill="#9a8f7f">三</text>
 <text x="48" y="657" font-size="10" fill="#9a8f7f">五</text>

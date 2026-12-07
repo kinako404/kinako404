@@ -265,7 +265,7 @@ def render(theme: str, cfg: dict, s: dict) -> str:
         value = row["value"].replace("{uptime}", s["uptime"])
         add(f'<text x="{x0}" y="{y}" font-size="13.5" font-weight="700" fill="{key_color}">{esc(row["key"])}</text>')
         add(f'<text x="{x0 + 96}" y="{y}" font-size="13.5" fill="{t["overlay"]}">:</text>')
-        if row["key"] == "Languages":
+        if "·" in value:
             segs = [p.strip() for p in value.split("·")]
             spans = []
             for k, seg in enumerate(segs):
@@ -275,7 +275,7 @@ def render(theme: str, cfg: dict, s: dict) -> str:
             add(f'<text x="{x0 + 116}" y="{y}" font-size="13.5">{"".join(spans)}</text>')
         else:
             add(f'<text x="{x0 + 116}" y="{y}" font-size="13.5" fill="{t["text"]}">{esc(value)}</text>')
-        y += 25
+        y += 30 if len(prof["rows"]) <= 6 else 25
 
     for i, c in enumerate(("azuki", "peach", "kinako", "matcha", "sky", "lavender", "sakura")):
         add(f'<rect x="{x0 + i * 30}" y="{y + 4}" width="24" height="12" rx="3" fill="{t[c]}"/>')
