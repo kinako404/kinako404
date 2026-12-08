@@ -823,7 +823,7 @@
 <path d="M1 392 V771 a14 14 0 0 0 14 14 H885 a14 14 0 0 0 14 -14 V392" fill="#f3ecdf" stroke="#d9cdb8"/>
 <line x1="1" y1="392" x2="899" y2="392" stroke="#d9cdb8"/>
 <text x="28" y="422" font-size="12.5"><tspan fill="#5f8a2e" font-weight="700">$</tspan><tspan fill="#6b6152" dx="6">gh stats --live</tspan></text>
-<text x="872" y="422" font-size="11" text-anchor="end" fill="#9a8f7f">synced 2026-12-07 21:10 UTC · github actions</text>
+<text x="872" y="422" font-size="11" text-anchor="end" fill="#9a8f7f">synced 2026-12-08 11:00 UTC · github actions</text>
 <rect x="28.0" y="438" width="202.0" height="66" rx="8" fill="#fbf7ef" stroke="#d9cdb8"/>
 <rect x="38.0" y="450" width="3" height="42" rx="1.5" fill="#a8772f"/>
 <text x="52.0" y="462" font-size="11" fill="#6b6152">总贡献</text>
@@ -1225,6 +1225,7 @@
 <rect x="837" y="662" width="12" height="12" rx="2.5" fill="#a9c97a"/>
 <rect x="852" y="572" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
 <rect x="852" y="587" width="12" height="12" rx="2.5" fill="#cfe0a8"/>
+<rect x="852" y="602" width="12" height="12" rx="2.5" fill="#ebe3d2"/>
 <text x="48" y="597" font-size="10" fill="#9a8f7f">一</text>
 <text x="48" y="627" font-size="10" fill="#9a8f7f">三</text>
 <text x="48" y="657" font-size="10" fill="#9a8f7f">五</text>
@@ -1237,10 +1238,10 @@
 <text x="830" y="695" font-size="10" fill="#9a8f7f">多</text>
 <clipPath id="bar-light"><rect x="28" y="728" width="844" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar-light)">
-<rect x="28.00" y="728" width="630.06" height="8" fill="#a8772f"/>
-<rect x="657.56" y="728" width="87.70" height="8" fill="#5f8a2e"/>
+<rect x="28.00" y="728" width="630.05" height="8" fill="#a8772f"/>
+<rect x="657.55" y="728" width="87.70" height="8" fill="#5f8a2e"/>
 <rect x="744.76" y="728" width="85.45" height="8" fill="#3d7fa3"/>
-<rect x="829.71" y="728" width="28.97" height="8" fill="#7a5fb8"/>
+<rect x="829.71" y="728" width="28.98" height="8" fill="#7a5fb8"/>
 <rect x="858.18" y="728" width="10.11" height="8" fill="#c4566f"/>
 <rect x="867.79" y="728" width="4.71" height="8" fill="#9a8f7f"/>
 </g>
